@@ -3,88 +3,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BCA 1st sem routine</title>
+    <title>BCA 1st Sem Routine</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+            background: #f7f7f7;
+        }
+
+        h1, h2 {
+            text-align: center;
+            margin: 5px 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background: #e6e6e6;
+            font-weight: bold;
+        }
+
+        .break-cell {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            font-weight: bold;
+            background: #f0f0f0;
+        }
+    </style>
 </head>
+
 <body>
-   <h1 style="text-align: center;">Nihareeka College of IT and Management</h1>
-    <h2 style="text-align: center;">Bachelor in Computer Application</h2>
-   <h2 style="text-align: center;"> First(1st) semester Regular class schedule-2081 Batch</h2>
-   <h2 style="text-align: center;">Effective from 2081-07-26</h2>
-   <center>
-   <table border="1" style="text-align: center;">
-   <thead>
-    
-    <tr>
-    <th>Days</th>
-    <th>6:15-7:00 AM</th>
-    <th>7:00-7:45 AM</th>
-    <th>7:45-8:30 AM</th>
-    <th>8:30-8:50 AM</th>
-    <th>8:50-9:35 AM</th>
-    <th>9:35-10:20 AM</th>
-    </tr>
-   </thead>
-   <tr>
-    
-    <td>Sunday</td>
-    <td>CAEN 103- <br> English I<br>(JK)</td>
-    <td>CACS 101-Computer<br> Fundamental and Application<br>(DBA)</td>
-    <td>CACS 105-<br> Digital logic<br>(UR)</td>
-    <td rowspan="7"  >B<br>R<br>E<br>A<br>K</td>
-    <td>CAMT 104-<br>Mathematices I<br>(AK)</td>
-    <td>CACO 102-Society <br>and Technology<br>(RP)</td> 
-   </tr>
-   <tr>
-   <td>Monday</td>
-   <td>CAEN 103-<br>English I<br>(JK)</td>
-   <td>CACS 101-Computer<br> Fundamental and Application<br>(DBA)</td>
-   <td>CACS 105-<br> Digital logic<br>(UR)</td>
-    
-    <td>CAMT 104-<br>Mathematices I<br>(AK)</td>
-    <td>CACO 102-Society <br>and Technology<br>(RP)</td> 
-   </tr>
-   <tr>
-   <td>Tuesday</td>
-   <td>CAEN 103-<br>English I<br>(JK)</td>
-   <td>CACS 101-Computer<br> Fundamental and Application<br>(DBA)</td>
-   <td>CACS 105-<br> Digital logic<br>(UR)</td>
-    
-    <td>CAMT 104-<br>Mathematices I<br>(AK)</td>
-    <td>CACO 102-Society <br>and Technology<br>(RP)</td> 
-   </tr>
-<tr>
-   <td>Wednesday</td>
-   <td>CAEN 103-<br>English I<br>(JK)</td>
-   <td>CACS 101-Computer<br> Fundamental and Application<br>(DBA)</td>
-   <td>CACS 105-<br> Digital logic<br>(UR)</td>
-    
-    <td>CAMT 104-<br>Mathematices I<br>(AK)</td>
-    <td>CACO 102-Society <br>and Technology<br>(RP)</td>  
-</tr>
-<tr>
-<td>Thursday</td>
-   <td>CAEN 103-<br>English I<br>(JK)</td>
-   <td>CACS 101-Computer<br> Fundamental and Application<br>(DBA)</td>
-   <td>CACS 105-<br> Digital logic<br>(UR)</td>
 
-    <td>CAMT 104-<br>Mathematices I<br>(AK)</td>
-    <td>CACO 102-Society <br>and Technology<br>(RP)</td>  
-</tr>
-<tr>
-  <td>Friday</td>
-   <td>CAEN 103-<br>English I<br>(JK)</td>
-   <td>CACS 101-Computer<br> Fundamental and Application<br>(DBA)</td>
-   <td>CACS 105-<br> Digital logic<br>(UR)</td>
-    
-    <td>CAMT 104-<br>Mathematices I<br>(AK)</td>
-    <td>CACO 102-Society <br>and Technology<br>(RP)</td>    
-</tr>
-   </table>
-   
-</center>
+<div class="container">
 
-    
+    <h1>Nihareeka College of IT and Management</h1>
+    <h2>Bachelor in Computer Application</h2>
+    <h2>1st Semester – Regular Class Schedule (2081 Batch)</h2>
+    <h2>Effective from 2081-07-26</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Days</th>
+                <th>6:15–7:00 AM</th>
+                <th>7:00–7:45 AM</th>
+                <th>7:45–8:30 AM</th>
+                <th>8:30–8:50 AM</th>
+                <th>8:50–9:35 AM</th>
+                <th>9:35–10:20 AM</th>
+            </tr>
+        </thead>
+
+        <tr>
+            <td>Sunday</td>
+            <td>CAEN 103<br>English I<br>(JK)</td>
+            <td>CACS 101<br>Computer Fundamentals<br>(DBA)</td>
+            <td>CACS 105<br>Digital Logic<br>(UR)</td>
+            <td class="break-cell" rowspan="6">BREAK</td>
+            <td>CAMT 104<br>Mathematics I<br>(AK)</td>
+            <td>CACO 102<br>Society & Technology<br>(RP)</td>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td>CAEN 103<br>English I<br>(JK)</td>
+            <td>CACS 101<br>Computer Fundamentals<br>(DBA)</td>
+            <td>CACS 105<br>Digital Logic<br>(UR)</td>
+            <td>CAMT 104<br>Mathematics I<br>(AK)</td>
+            <td>CACO 102<br>Society & Technology<br>(RP)</td>
+        </tr>
+
+        <tr>
+            <td>Tuesday</td>
+            <td>CAEN 103<br>English I<br>(JK)</td>
+            <td>CACS 101<br>Computer Fundamentals<br>(DBA)</td>
+            <td>CACS 105<br>Digital Logic<br>(UR)</td>
+            <td>CAMT 104<br>Mathematics I<br>(AK)</td>
+            <td>CACO 102<br>Society & Technology<br>(RP)</td>
+        </tr>
+
+        <tr>
+            <td>Wednesday</td>
+            <td>CAEN 103<br>English I<br>(JK)</td>
+            <td>CACS 101<br>Computer Fundamentals<br>(DBA)</td>
+            <td>CACS 105<br>Digital Logic<br>(UR)</td>
+            <td>CAMT 104<br>Mathematics I<br>(AK)</td>
+            <td>CACO 102<br>Society & Technology<br>(RP)</td>
+        </tr>
+
+        <tr>
+            <td>Thursday</td>
+            <td>CAEN 103<br>English I<br>(JK)</td>
+            <td>CACS 101<br>Computer Fundamentals<br>(DBA)</td>
+            <td>CACS 105<br>Digital Logic<br>(UR)</td>
+            <td>CAMT 104<br>Mathematics I<br>(AK)</td>
+            <td>CACO 102<br>Society & Technology<br>(RP)</td>
+        </tr>
+
+        <tr>
+            <td>Friday</td>
+            <td>CAEN 103<br>English I<br>(JK)</td>
+            <td>CACS 101<br>Computer Fundamentals<br>(DBA)</td>
+            <td>CACS 105<br>Digital Logic<br>(UR)</td>
+            <td>CAMT 104<br>Mathematics I<br>(AK)</td>
+            <td>CACO 102<br>Society & Technology<br>(RP)</td>
+        </tr>
+
+    </table>
+
+</div>
 
 </body>
-
 </html>
